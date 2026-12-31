@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Caminos de Hierro y Barro — RPG Medieval</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="frame">
+    <canvas id="scene" width="960" height="540"></canvas>
+
+    <!-- HUD superior -->
+    <div class="hud-top">
+      <div class="panel" id="statsPanel"></div>
+      <div class="panel" id="envPanel"></div>
+    </div>
+
+    <!-- Registro narrativo -->
+    <div class="log-panel" id="logPanel"></div>
+
+    <!-- Controles inferiores -->
+    <div class="controls" id="travelControls">
+      <button id="btnAdvance">Avanzar (W)</button>
+      <button id="btnBrake">Frenar (S)</button>
+      <button id="btnVisor">Visor yelmo (V)</button>
+      <button id="btnSharpen">Afilar acero</button>
+      <button id="btnRepair">Reparar eje</button>
+      <button id="btnBandage">Vendar herida</button>
+      <button id="btnRest">Descansar</button>
+    </div>
+
+    <!-- Controles de combate (aparecen solo en emboscada) -->
+    <div class="controls hidden" id="combatControls">
+      <button data-act="up">Golpe Arriba (1)</button>
+      <button data-act="left">Golpe Izq. (2)</button>
+      <button data-act="right">Golpe Der. (3)</button>
+      <button data-act="thrust">Estocada (4)</button>
+      <button data-act="parry">Parada (5)</button>
+      <button data-act="flee">Huir (F)</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
